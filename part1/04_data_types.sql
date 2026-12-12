@@ -43,6 +43,6 @@ INSERT INTO basics.users(
   skills,
   metadata
 )
-VALUES ('Aditya', 'adi@gmail.com', 23, 40_000_000, TRUE, ARRAY['PYTHON','REACT','NODEJS'],'{"city":"Ahmedabad","role":"Developer"}');
+VALUES ('Aditya', 'adi@gmail.com', 23, 40_000_000, TRUE, ARRAY['PYTHON','REACT','NODEJS'],'{"city":"Ahmedabad","role":"Developer"}'),('Raj', 'raj@gmail.com', 24, 50_000_000, TRUE, ARRAY['Kotlin','Java','Spring boot'],'{"city":"Noida","role":"Engineer"}');
 
 SELECT * FROM basics.users;
