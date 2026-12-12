@@ -26,3 +26,9 @@ SELECT * FROM basics.value_examples WHERE score = 0;
 
 -- Let's see the reverse result for the things which we have done above ->
 SELECT * FROM basics.value_examples WHERE nickname IS NOT NULL;
+-- id | nickname |      bio       | score
+-- ----+----------+----------------+-------
+--  2 |          | empty nickname |    20
+--  3 | Aditya   |                |     0
+--  4 | john     |                |
+-- (3 rows)
