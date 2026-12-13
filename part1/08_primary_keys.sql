@@ -10,4 +10,8 @@ CREATE TABLE basics.courses(
 );
 INSERT INTO basics.courses(title,price)
 VALUES('course1',200),('course1',200);
+-- SELECT * FROM basics.courses WHERE id = 1;
+
+INSERT INTO basics.courses(id,title,price)
+VALUES('course1',200);
 SELECT * FROM basics.courses;
